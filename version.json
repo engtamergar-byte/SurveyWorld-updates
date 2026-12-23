@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "0.6.3",
-  "url": "SurveyWorld-0.6.3.apk",
-  "sha256": "b5cb859c09f270efb84d3e84fec87297d5def822c767408ec2f32ee05a7a8bda",
-  "notes": "التطبيق بقى يتحدّث لوحده: بيدوّر على النسخ الجديدة وينزّلها في الخلفية، ويتأكد إنها موقّعة بنفس المفتاح قبل ما يثبّتها."
+  "versionCode": 19,
+  "versionName": "0.6.4",
+  "url": "SurveyWorld-0.6.4.apk",
+  "sha256": "76b263e87ec3cf796cc0c08bcb8a31cf118f937ba4a393103c1e2fc681186abc",
+  "notes": "نسخة تجربة للتحديث التلقائي، مفيهاش تغيير في المميزات."
 }
