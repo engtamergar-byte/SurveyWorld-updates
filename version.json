@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "0.6.4",
-  "url": "SurveyWorld-0.6.4.apk",
-  "sha256": "76b263e87ec3cf796cc0c08bcb8a31cf118f937ba4a393103c1e2fc681186abc",
-  "notes": "نسخة تجربة للتحديث التلقائي، مفيهاش تغيير في المميزات."
+  "versionCode": 20,
+  "versionName": "0.6.5",
+  "url": "SurveyWorld-0.6.5.apk",
+  "sha256": "5337e6dc16084df11280ac526ea18d6c60a55fcc105c3c858c5ea816af1b1541",
+  "notes": "جديد: «البحث عن تحديثات» في القايمة اللي فوق (≡) جنب دقة الموقع."
 }
